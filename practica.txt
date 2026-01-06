@@ -1,1 +1,2 @@
 Aprendiendo a utilizar Git
+voy a utilizar más comonados a ver si consigo que funcionen
